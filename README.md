@@ -45,7 +45,7 @@ The tenant enumeration technique, backend API, and core concept are all Micah's 
 ## Installation
 
 ```bash
-git clone https://github.com/youruser/tenant-domains
+git clone https://github.com/pran0x/tenant-domains
 cd tenant-domains
 chmod +x tenant-domains.sh
 ```
